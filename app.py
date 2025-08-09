@@ -23,7 +23,7 @@ def text_to_speech(text):
     engine = pyttsx3.init()  # Initialize pyttsx3 engine
     engine.say(text.replace("*", ""))  # Remove asterisks before speaking
     engine.runAndWait()
-
+#This is chatbot
 # Function to transcribe speech to text
 def speech_to_text():
     r = sr.Recognizer()
